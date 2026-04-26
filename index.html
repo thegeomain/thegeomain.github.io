@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple JavaScript Game</title>
+    <style>
+        canvas {
+            border: 2px solid black;
+            display: block;
+            margin: 20px auto;
+            background-color: #f0f0f0;
+        }
+        #pieceSelector {
+            text-align: center;
+            margin-top: 20px;
+        }
+        #pieceSelector label {
+            margin: 0 15px;
+            font-weight: bold;
+            cursor: pointer;
+            user-select: none;
+        }
+        #optimalContainer {
+            text-align: center;
+            margin-top: 10px;
+        }
+        #optimalMessage {
+            font-weight: bold;
+            margin-top: 10px;
+            min-height: 24px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas" width="600" height="600"></canvas>
+    <div id="pieceSelector">
+        <label>
+            <input type="radio" name="piece" value="rook" checked> Rook (&#9814;)
+        </label>
+        <label>
+            <input type="radio" name="piece" value="bishop"> Bishop (&#9815;)
+        </label>
+        <label>
+            <input type="radio" name="piece" value="knight"> Knight (&#9816;)
+        </label>
+        <label>
+            <input type="radio" name="piece" value="obstacle"> Obstacle
+        </label>
+    </div>
+    <!--<div id="optimalContainer">-->
+        <!--<button id="displayOptimalBtn">Display Optimal</button>-->
+        <!--<div id="optimalMessage"></div>-->
+    <!--</div>-->
+    <script src="script.js"></script>
+</body>
+</html>
